@@ -1,7 +1,10 @@
 
 <div align="center">
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Grenze+Gotisch&size=24&pause=1000&color=848D12&background=D0D0D000&center=true&vCenter=true&random=true&width=435&lines=SURYANSH+KASHAV;CHARLIESYFER;CHARLIE)](https://git.io/typing-svg)
+  
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Grenze+Gotisch&size=24&pause=1000&color=848D12&background=D0D0D000&center=true&vCenter=true&random=true&width=435&lines=SURYANSH+KASHAV;CHARLIESYFER;CHARLIE" alt="Typing SVG" /></a>
+  
 </div>
+
 ---
 
 🌱 I’m currently learning
