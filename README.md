@@ -13,21 +13,18 @@
 ---
 <div align="center">
 
-  
 [![GitHub Streak](https://streak-stats.demolab.com?user=SKCharlie-17&theme=onedark-duo&hide_border=true&mode=weekly&hide_current_streak=true&hide_longest_streak=true)](https://git.io/streak-stats)
-
 
 </div>
 ---
+
 ## Skills
 
-# Frontend
+Frontend
 
 <div align="center">
 
-  
 [![My Skills](https://skillicons.dev/icons?i=js)](https://devdocs.io/javascript/)
-
 
 </div>
 <!--
