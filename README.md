@@ -7,7 +7,8 @@
 
 ---
 
-<h2> Hi, myself Suryansh Kashav </h2>
+<h3> Hi, myself Suryansh Kashav </h3>
+
 Aspiring software engineer focused on backend development, system design, and building scalable applications. Constantly experimenting, learning, and refining ideas into working software.
 
 🌱 Presently Researching
@@ -68,23 +69,25 @@ Developer Tools
 ![GitHub](https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-## 🧐 Interested In
+---
+
+<h3> 🧐 Interested In </h3>
 
 Software Development | Backend Engineering | Application Development
 
-</div>
-
 <hr>
+
 <details>
+  
 <div align="center">
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=SKCharlie-17&theme=onedark-duo&hide_border=true&mode=weekly&hide_current_streak=true&hide_longest_streak=true)](https://git.io/streak-stats)
 
 </div>
 
-</details>
+<!-- </details>
 
 📫 How to reach me: ...
 
 - ⚡ Fun fact: ...
--->
+--> -->
