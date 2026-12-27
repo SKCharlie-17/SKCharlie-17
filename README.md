@@ -1,5 +1,5 @@
- <h3> Hi, myself 
-<div align="bottom"><img src="https://readme-typing-svg.demolab.com?font=Grenze+Gotisch&pause=1000&color=848D12&background=D0D0D000&vCenter=true&random=true&width=435&height=30&lines=SURYANSH+KASHAV;CHARLIESYFER;CHARLIE" align="bottom"/> </div>
+<div align="bottom"> <h3> Hi, myself 
+<img src="https://readme-typing-svg.demolab.com?font=Grenze+Gotisch&pause=1000&color=848D12&background=D0D0D000&vCenter=true&random=true&width=435&height=30&lines=SURYANSH+KASHAV;CHARLIESYFER;CHARLIE" align="bottom"/> </div>
 </h3> 
 
 Aspiring software engineer focused on backend development, system design, and building scalable applications. Constantly experimenting, learning, and refining ideas into working software.
