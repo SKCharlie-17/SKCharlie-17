@@ -1,5 +1,4 @@
-<div align="bottom"> <h3> Hi, myself 
-<img src="https://readme-typing-svg.demolab.com?font=Grenze+Gotisch&pause=1000&color=848D12&background=D0D0D000&vCenter=true&random=true&width=435&height=30&lines=SURYANSH+KASHAV;CHARLIESYFER;CHARLIE" align="bottom"/> </div>
+ <h3> Hi, myself  <div align="bottom"> < img src="https://readme-typing-svg.demolab.com?font=Grenze+Gotisch&pause=1000&color=848D12&background=D0D0D000&vCenter=true&random=true&width=435&height=30&lines=SURYANSH+KASHAV;CHARLIESYFER;CHARLIE" align="bottom" /> </div>
 </h3> 
 
 Aspiring software engineer focused on backend development, system design, and building scalable applications. Constantly experimenting, learning, and refining ideas into working software.
@@ -63,7 +62,7 @@ IDEs & Editors
 
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
+![Dev-C++](https://img.shields.io/badge/Dev--C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 
 Developer Tools
@@ -76,7 +75,7 @@ Developer Tools
   
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=SKCharlie-17&theme=onedark-duo&hide_border=true&mode=weekly&hide_current_streak=true&hide_longest_streak=true)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=SKCharlie-17&theme=onedark-duo&hide_border=true&mode=weekly)](https://git.io/streak-stats)
 
 </div>
 
