@@ -8,7 +8,6 @@
 ---
 
 ## Hi, myself Suryansh Kashav
-
 Aspiring software engineer focused on backend development, system design, and building scalable applications. Constantly experimenting, learning, and refining ideas into working software.
 
 🌱 Presently Researching
@@ -21,7 +20,6 @@ Database Management
 
 
 ## 📝 Skills
-
 Frontend
 
 <div align="center">
