@@ -19,8 +19,11 @@ Database Management
 
 ---
 
+<h3> 🧐 Interested In </h3>
 
- <h3> ⚔️ Technical Arsenal </h3> 
+Software Development | Backend Engineering | Application Development
+
+<h3> ⚔️ Technical Arsenal </h3> 
 
 Frontend Development
 
@@ -71,13 +74,11 @@ Developer Tools
 
 ---
 
-<h3> 🧐 Interested In </h3>
 
-Software Development | Backend Engineering | Application Development
 
 <hr>
 
-<details>
+<details open>
   
 <div align="center">
 
@@ -85,9 +86,10 @@ Software Development | Backend Engineering | Application Development
 
 </div>
 
-<!-- </details>
+</details>
 
-📫 How to reach me: ...
+
+<!-- 📫 How to reach me: ...
 
 - ⚡ Fun fact: ...
---> -->
+--> --> -->
