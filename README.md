@@ -1,4 +1,4 @@
-<b> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=bold&size=28&pause=1000&color=538693&background=D0D0D000&repeat=false&random=true&width=435&height=40&lines=About+Me" alt="Typing SVG" /></a>
+<b> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=bold&size=28&pause=1000&color=538693&background=D0D0D000&repeat=false&random=true&width=435&height=35&lines=About+Me" alt="Typing SVG" /></a>
 </b>
 
 <hr>
