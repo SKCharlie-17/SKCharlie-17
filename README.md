@@ -1,4 +1,4 @@
-<h3> Hi, myself <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Grenze+Gotisch&size=18&pause=1000&color=848D12&background=D0D0D000&center=false&vCenter=false&random=true&width=435&lines=SURYANSH+KASHAV;CHARLIESYFER;CHARLIE" alt="Typing SVG" /></a> </h3>
+<h3> Hi, myself <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Grenze+Gotisch&pause=1000&color=848D12&background=D0D0D000&random=true&width=435&height=30&lines=SURYANSH+KASHAV;CHARLIESYFER;CHARLIE" alt="Typing SVG" /></a> </h3>
 
 Aspiring software engineer focused on backend development, system design, and building scalable applications. Constantly experimenting, learning, and refining ideas into working software.
 
