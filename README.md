@@ -7,7 +7,7 @@
 
 ---
 
-## Hi, myself Suryansh Kashav
+<h2> Hi, myself Suryansh Kashav </h2>
 Aspiring software engineer focused on backend development, system design, and building scalable applications. Constantly experimenting, learning, and refining ideas into working software.
 
 🌱 Presently Researching
@@ -19,9 +19,7 @@ Database Management
 ---
 
 
-## ⚔️ Technical Arsenal 
-
-⚔️ Technical Arsenal
+ <h3> ⚔️ Technical Arsenal </h3> 
 
 Frontend Development
 
