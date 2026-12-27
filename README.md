@@ -19,15 +19,7 @@ Database Management
 ---
 
 
-## ⚔️ Technical Arsenal <br>Frontend
-
-<div align="center">
-
-React Js
-JavaSrcript
-HTML 5
-CSS 3
-
+## ⚔️ Technical Arsenal 
 
 ⚔️ Technical Arsenal
 
@@ -42,7 +34,6 @@ Frontend Development
 Programming Languages
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C](https://img.shields.io/badge/c-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/c++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
