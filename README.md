@@ -18,6 +18,8 @@ Database Management
 
 Software Development | Backend Engineering | Application Development
 
+<hr>
+
 <h3> ⚔️ Technical Arsenal </h3> 
 
 
