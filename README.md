@@ -80,7 +80,7 @@ Developer Tools
   
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=SKCharlie-17&theme=onedark-duo&hide_border=true&mode=weekly)]
+[![GitHub Streak](https://streak-stats.demolab.com?user=SKCharlie-17&theme=onedark-duo&hide_border=true&mode=weekly)...]
 
 </div>
 
